@@ -7,9 +7,6 @@
 
 #
 
-Sou Anderson Moreira, um engenheiro em ascensão. Comecei a aprender mais sobre desenvolvimento de software ainda na infância, e não parei desde então. Mantenho um conhecimento bem diversificado procurando criar um alicerce firme para novas pesquisas e trabalhos.
-
-"Ou encontrarei um caminho ou farei um."
  
 #
 
